@@ -229,32 +229,22 @@ sdns://AQcAAAAAAAAAFlsyYTEwOjUwYzA6OjI6ZmZdOjU0NDMgtehE1rg6Pj4SaOtoH76nDePF-mjb1
 ## alidns-doh
 
 Alibaba Cloud Public DNS resolver.
-Operated by Alibaba Cloud for mainland China, with domestic, Hong Kong and overseas access nodes.
+Operated by Alibaba Cloud for Mainland China, with domestic, Hong Kong and overseas access nodes.
 Homepage: https://alidns.com
 Warning: GFW filtering rules are applied by this resolver.
 
-sdns://AgAAAAAAAAAACTIyMy41LjUuNSCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMAkyMjMuNS41LjUKL2Rucy1xdWVyeQ
-sdns://AgAAAAAAAAAACTIyMy42LjYuNiCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMAkyMjMuNi42LjYKL2Rucy1xdWVyeQ
-sdns://AgAAAAAAAAAADTEyMC41NS4yMDMuNDQgmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzANMTIwLjU1LjIwMy40NAovZG5zLXF1ZXJ5
-sdns://AgAAAAAAAAAACzQ3LjEwOC4wLjYzIJjj1eU2rylYzS9_FPcE70onbSXjPNZfLmX15PJyfBMwCzQ3LjEwOC4wLjYzCi9kbnMtcXVlcnk
-sdns://AgAAAAAAAAAADTM5LjEwMy4yNi4yMDQgmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzANMzkuMTAzLjI2LjIwNAovZG5zLXF1ZXJ5
-sdns://AgAAAAAAAAAADzEzOS4xMjkuMTM3LjEzNyCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMA8xMzkuMTI5LjEzNy4xMzcKL2Rucy1xdWVyeQ
-sdns://AgAAAAAAAAAADjEyMy4xODQuMTk4LjIyIJjj1eU2rylYzS9_FPcE70onbSXjPNZfLmX15PJyfBMwDjEyMy4xODQuMTk4LjIyCi9kbnMtcXVlcnk
-sdns://AgAAAAAAAAAADDE4Mi40MC43MC4xMiCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMAwxODIuNDAuNzAuMTIKL2Rucy1xdWVyeQ
-sdns://AgAAAAAAAAAADTguMTI5LjE1Mi4yMzAgmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzANOC4xMjkuMTUyLjIzMAovZG5zLXF1ZXJ5
-sdns://AgAAAAAAAAAACjEuNzEuMjAuMzcgmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzAKMS43MS4yMC4zNwovZG5zLXF1ZXJ5
-
+sdns://AgAAAAAAAAAACTIyMy41LjUuNaDCTtsclnMfMeiKxzU6cMomNaTpVguqIv7fAVag4B-0ByCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMBJkbnMuYWxpZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
+sdns://AgAAAAAAAAAACTIyMy42LjYuNqDCTtsclnMfMeiKxzU6cMomNaTpVguqIv7fAVag4B-0ByCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMBJkbnMuYWxpZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
 
 ## alidns-doh-ipv6
 
 Alibaba Cloud Public DNS resolver.
-IPv6 endpoint. Operated by Alibaba Cloud for mainland China, with domestic, Hong Kong and overseas access nodes.
+IPv6 endpoint. Operated by Alibaba Cloud for Mainland China, with domestic, Hong Kong and overseas access nodes.
 Homepage: https://alidns.com
 Warning: GFW filtering rules are applied by this resolver.
 
-sdns://AgAAAAAAAAAADlsyNDAwOjMyMDA6OjFdIK2gmVkZ_NvlkqaeKhhaV0GRs7d6zhoWaxhUOWlbnCW2CTIyMy41LjUuNQovZG5zLXF1ZXJ5
-sdns://AgAAAAAAAAAAE1syNDAwOjMyMDA6YmFiYTo6MV0graCZWRn82-WSpp4qGFpXQZGzt3rOGhZrGFQ5aVucJbYJMjIzLjUuNS41Ci9kbnMtcXVlcnk
-
+sdns://AgAAAAAAAAAADlsyNDAwOjMyMDA6OjFdoMJO2xyWcx8x6IrHNTpwyiY1pOlWC6oi_t8BVqDgH7QHIJjj1eU2rylYzS9_FPcE70onbSXjPNZfLmX15PJyfBMwEmRucy5hbGlkbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
+sdns://AgAAAAAAAAAAE1syNDAwOjMyMDA6YmFiYTo6MV2gwk7bHJZzHzHoisc1OnDKJjWk6VYLqiL-3wFWoOAftAcgmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzASZG5zLmFsaWRucy5jb206NDQzCi9kbnMtcXVlcnk
 
 ## artikel10-doh-ipv4
 
@@ -5592,7 +5582,7 @@ Open-source project with advertising and threat blocking. More info on the homep
 sdns://AgAAAAAAAAAAAKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLglkbnNsb3cubWUKL2Rucy1xdWVyeQ
 
 
-## dnspod
+## dnspod-doh
 
 DNSPod Public DNS resolver.
 Available through servers in multiple locations.
@@ -5600,9 +5590,19 @@ Operated by Tencent Cloud DNSPod for users in China. Overseas access to the free
 Homepage: https://dnspod.cn
 Warning: GFW filtering rules are applied by this resolver.
 
-sdns://AgAAAAAAAAAADDEyMC41My41My41MwAMMTIwLjUzLjUzLjUzCi9kbnMtcXVlcnk
-sdns://AgAAAAAAAAAACjEuMTIuMTIuMTIACjEuMTIuMTIuMTIKL2Rucy1xdWVyeQ
-sdns://AgAAAAAAAAAACjEuMTIuMzQuNTYACjEuMTIuMTIuMTIKL2Rucy1xdWVyeQ
+sdns://AgAAAAAAAAAADDEyMC41My41My41MyDvRfYTApyfg7A_gOTXsHdlIMIcNS6G18pfZiPnoWACvwtkb2gucHViOjQ0MwovZG5zLXF1ZXJ5
+sdns://AgAAAAAAAAAACjEuMTIuMTIuMTIg70X2EwKcn4OwP4Dk17B3ZSDCHDUuhtfKX2Yj56FgAr8LZG9oLnB1Yjo0NDMKL2Rucy1xdWVyeQ
+
+
+## dnspod-doh-sm2
+
+DNSPod Public DNS resolver with sm2-based encryption.
+Available through a server located in Guangzhou, Guangdong.
+Operated by Tencent Cloud DNSPod for users in China. Overseas access to the free Public DNS service may be unreliable.
+Homepage: https://dnspod.cn
+Warning: GFW filtering rules are applied by this resolver.
+
+sdns://AgAAAAAAAAAADTEwNi41NS45MS4xNzQg70X2EwKcn4OwP4Dk17B3ZSDCHDUuhtfKX2Yj56FgAr8Pc20yLmRvaC5wdWI6NDQzCi9kbnMtcXVlcnk
 
 
 ## doh-cleanbrowsing-adult
