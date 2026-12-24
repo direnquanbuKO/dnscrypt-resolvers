@@ -226,7 +226,7 @@ sdns://AQcAAAAAAAAAFlsyYTEwOjUwYzA6OjE6ZmZdOjU0NDMgtehE1rg6Pj4SaOtoH76nDePF-mjb1
 sdns://AQcAAAAAAAAAFlsyYTEwOjUwYzA6OjI6ZmZdOjU0NDMgtehE1rg6Pj4SaOtoH76nDePF-mjb1ogUHb8uwGay2volMi5kbnNjcnlwdC51bmZpbHRlcmVkLm5zMS5hZGd1YXJkLmNvbQ
 
 
-## alidns-doh
+## alidns
 
 Alibaba Cloud Public DNS resolver.
 Operated by Alibaba Cloud for Mainland China, with domestic, Hong Kong and overseas access nodes.
@@ -237,7 +237,7 @@ sdns://AgAAAAAAAAAACTIyMy41LjUuNaDCTtsclnMfMeiKxzU6cMomNaTpVguqIv7fAVag4B-0ByCY4
 sdns://AgAAAAAAAAAACTIyMy42LjYuNqDCTtsclnMfMeiKxzU6cMomNaTpVguqIv7fAVag4B-0ByCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMBJkbnMuYWxpZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
 
 
-## alidns-doh-ipv6
+## alidns-ipv6
 
 Alibaba Cloud Public DNS resolver.
 IPv6 endpoint. Operated by Alibaba Cloud for Mainland China, with domestic, Hong Kong and overseas access nodes.
@@ -5584,7 +5584,7 @@ Open-source project with advertising and threat blocking. More info on the homep
 sdns://AgAAAAAAAAAAAKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLglkbnNsb3cubWUKL2Rucy1xdWVyeQ
 
 
-## dnspod-doh
+## dnspod
 
 DNSPod Public DNS resolver.
 Available through servers in multiple locations.
@@ -5596,7 +5596,7 @@ sdns://AgAAAAAAAAAADDEyMC41My41My41MyDvRfYTApyfg7A_gOTXsHdlIMIcNS6G18pfZiPnoWACv
 sdns://AgAAAAAAAAAACjEuMTIuMTIuMTIg70X2EwKcn4OwP4Dk17B3ZSDCHDUuhtfKX2Yj56FgAr8LZG9oLnB1Yjo0NDMKL2Rucy1xdWVyeQ
 
 
-## dnspod-doh-sm2
+## dnspod-sm2
 
 DNSPod Public DNS resolver with sm2-based encryption.
 Available through a server located in Guangzhou, Guangdong.
