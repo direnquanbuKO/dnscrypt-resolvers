@@ -589,14 +589,8 @@ Available through servers in multiple locations around the world.
 Non-filtering.
 Operated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/
 
-sdns://AgcAAAAAAAAABzEuMC4wLjEAEmRucy5jbG91ZGZsYXJlLmNvbQovZG5zLXF1ZXJ5
-sdns://AgcAAAAAAAAABzEuMC4wLjEABzEuMC4wLjEKL2Rucy1xdWVyeQ
-sdns://AgcAAAAAAAAADDE2Mi4xNTkuMzYuMQAMMTYyLjE1OS4zNi4xCi9kbnMtcXVlcnk
-sdns://AgcAAAAAAAAADDE2Mi4xNTkuNDYuMQAMMTYyLjE1OS40Ni4xCi9kbnMtcXVlcnk
-sdns://AgcAAAAAAAAADjEwNC4xNi4xMzIuMjI5ABJkbnMuY2xvdWRmbGFyZS5jb20KL2Rucy1xdWVyeQ
-sdns://AgcAAAAAAAAADjEwNC4xNi4xMzMuMjI5ABJkbnMuY2xvdWRmbGFyZS5jb20KL2Rucy1xdWVyeQ
-sdns://AgcAAAAAAAAADjEwNC4xNi4yNDkuMjQ5ABJjbG91ZGZsYXJlLWRucy5jb20KL2Rucy1xdWVyeQ
-sdns://AgcAAAAAAAAADjEwNC4xNi4yNDguMjQ5ABJjbG91ZGZsYXJlLWRucy5jb20KL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADjEwNC4xNi4yNDguMjQ5IEQS_5L8-HY5eWRcTdl2Osi8QzpFGhQYzH9yeJFWVI_jFmNsb3VkZmxhcmUtZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADjEwNC4xNi4yNDkuMjQ5IEQS_5L8-HY5eWRcTdl2Osi8QzpFGhQYzH9yeJFWVI_jFmNsb3VkZmxhcmUtZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
 
 
 ## cloudflare-family
@@ -606,7 +600,8 @@ Available through servers in multiple locations around the world.
 Blocks malware and adult-content domains.
 Operated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/
 
-sdns://AgMAAAAAAAAABzEuMC4wLjMABzEuMC4wLjMKL2Rucy1xdWVyeQ
+sdns://AgMAAAAAAAAABzEuMS4xLjMgRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-MdZmFtaWx5LmNsb3VkZmxhcmUtZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
+sdns://AgMAAAAAAAAABzEuMC4wLjMgRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-MdZmFtaWx5LmNsb3VkZmxhcmUtZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
 
 
 ## cloudflare-family-ipv6
@@ -616,8 +611,8 @@ Available through servers in multiple locations around the world.
 IPv6 endpoint. Blocks malware and adult-content domains.
 Operated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/
 
-sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTExM10AGlsyNjA2OjQ3MDA6NDcwMDo6MTExM106NDQzCi9kbnMtcXVlcnk
-sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTAwM10AGlsyNjA2OjQ3MDA6NDcwMDo6MTAwM106NDQzCi9kbnMtcXVlcnk
+sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTExM10gRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-MdZmFtaWx5LmNsb3VkZmxhcmUtZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
+sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTAwM10gRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-MdZmFtaWx5LmNsb3VkZmxhcmUtZG5zLmNvbTo0NDMKL2Rucy1xdWVyeQ
 
 
 ## cloudflare-ipv6
@@ -627,12 +622,8 @@ Available through servers in multiple locations around the world.
 IPv6 endpoint. Non-filtering.
 Operated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/
 
-sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTExMV0AGlsyNjA2OjQ3MDA6NDcwMDo6MTExMV06NDQzCi9kbnMtcXVlcnk
-sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTAwMV0AGlsyNjA2OjQ3MDA6NDcwMDo6MTAwMV06NDQzCi9kbnMtcXVlcnk
-sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6OjY4MTA6ODRlNV0AEmRucy5jbG91ZGZsYXJlLmNvbQovZG5zLXF1ZXJ5
-sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6OjY4MTA6ODVlNV0AEmRucy5jbG91ZGZsYXJlLmNvbQovZG5zLXF1ZXJ5
-sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6OjY4MTA6ZjhmOV0AEmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
-sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6OjY4MTA6ZjlmOV0AEmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6OjY4MTA6ZjhmOV0gRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-MWY2xvdWRmbGFyZS1kbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
+sdns://AgcAAAAAAAAAFlsyNjA2OjQ3MDA6OjY4MTA6ZjlmOV0gRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-MWY2xvdWRmbGFyZS1kbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
 
 
 ## cloudflare-security
@@ -642,7 +633,8 @@ Available through servers in multiple locations around the world.
 Blocks malware domains.
 Operated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/
 
-sdns://AgMAAAAAAAAABzEuMC4wLjIABzEuMC4wLjIKL2Rucy1xdWVyeQ
+sdns://AgMAAAAAAAAABzEuMS4xLjIgRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-Mfc2VjdXJpdHkuY2xvdWRmbGFyZS1kbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
+sdns://AgMAAAAAAAAABzEuMC4wLjIgRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-Mfc2VjdXJpdHkuY2xvdWRmbGFyZS1kbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
 
 
 ## cloudflare-security-ipv6
@@ -652,8 +644,8 @@ Available through servers in multiple locations around the world.
 IPv6 endpoint. Blocks malware domains.
 Operated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/
 
-sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTExMl0AGlsyNjA2OjQ3MDA6NDcwMDo6MTExMl06NDQzCi9kbnMtcXVlcnk
-sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTAwMl0AGlsyNjA2OjQ3MDA6NDcwMDo6MTAwMl06NDQzCi9kbnMtcXVlcnk
+sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTExMl0gRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-Mfc2VjdXJpdHkuY2xvdWRmbGFyZS1kbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
+sdns://AgMAAAAAAAAAFlsyNjA2OjQ3MDA6NDcwMDo6MTAwMl0gRBL_kvz4djl5ZFxN2XY6yLxDOkUaFBjMf3J4kVZUj-Mfc2VjdXJpdHkuY2xvdWRmbGFyZS1kbnMuY29tOjQ0MwovZG5zLXF1ZXJ5
 
 
 ## comodo-02
